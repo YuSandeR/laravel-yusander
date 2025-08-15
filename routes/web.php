@@ -38,6 +38,12 @@ Route::get('/checkout', function () {
     return 'This is my checkout page!';
 });
 
+Route::get('/view1', function () {
+    return view('myview1');
+});
+
+Route::get('/abc', [NewController::class,'idx']);
+
 // Route::get('/users/{user}', function (User $user) {
 //     return 'Hello ' . $user;
 // });
