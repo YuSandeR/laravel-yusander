@@ -9,6 +9,7 @@ class NewController extends Controller
     //
     public function idx()
     {
-        return view('myview1');
+        //return view('myview1');
+        return "Hello from NewController!";
     }
 }
